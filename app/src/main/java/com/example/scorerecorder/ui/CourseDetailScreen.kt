@@ -327,7 +327,7 @@ fun CourseDetailScreen(
             onDismiss = { showRegionDialog = false })
     }
     parPick?.let { hi ->
-        SingleValuePopup("파 (1~5)", pars[hi] ?: 0,
+        SingleValuePopup("파 (1~5)", pars[hi] ?: 3,
             onConfirm = { pars[hi] = it; parPick = null },
             onDismiss = { parPick = null },
             min = 1, max = 5)
